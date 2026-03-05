@@ -1,0 +1,61 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Build output
+build/
+dist/
+
+# Local environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+logs/**/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Optional: test coverage
+coverage/
+node_modules/
+client/dist/
+.vercel
+
+
+env.cloudrun.yaml
+env.cloudrun
+
+client/.env.production
+client/.env.*
+!.env.example
+
+client/.env
+client/.env.*
+stripeKeys.txtbuildlog.txt
+buildlog.txt
+stripeKeys.txt
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+# Generated IDF derivative artifacts (safe to ignore)
+server/data/**/*_qq.pdf
+server/data/**/*_qq.png
+server/data/**/*_r.pdf
+server/data/**/*_r.png
+server/data/**/*_t.pdf
+server/data/**/*_t.png
